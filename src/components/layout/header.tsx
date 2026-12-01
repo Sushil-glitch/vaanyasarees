@@ -51,19 +51,19 @@ export function Header() {
   }, [path]);
 
   const active = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
-  const isHome = path === "/";
-  const onDark = compact || isHome;
+  const hasDarkHero = ["/", "/about", "/contact", "/collections", "/products", "/wholesale", "/wishlist", "/enquiry"].includes(path);
+  const onDark = compact || hasDarkHero;
 
   return (
     <>
       <div ref={sentinelRef} aria-hidden className="pointer-events-none h-px w-full" />
-      <header className={cx("sticky top-0 z-40 h-18 px-3 pt-2.5 sm:px-6", isHome && "-mb-18")}>
+      <header className={cx("sticky top-0 z-40 h-18 px-3 pt-2.5 sm:px-6", hasDarkHero && "-mb-18")}>
         <div
           className={cx(
             "mx-auto max-w-7xl rounded-2xl transition-[background-color,border-color,box-shadow,backdrop-filter] duration-300 ease-out motion-reduce:transition-none sm:rounded-full",
             compact
               ? "border border-gold/40 bg-burgundy/65 text-ivory shadow-[0_18px_42px_-12px_rgb(62_17_29/0.35)] ring-1 ring-inset ring-white/15 backdrop-blur-xl backdrop-saturate-150"
-              : cx("border border-transparent bg-transparent", isHome ? "text-ivory" : "text-charcoal"),
+              : cx("border border-transparent bg-transparent", hasDarkHero ? "text-ivory" : "text-charcoal"),
           )}
         >
           <div className="wrap flex h-14 items-center justify-between gap-2 !px-4 sm:!px-7">

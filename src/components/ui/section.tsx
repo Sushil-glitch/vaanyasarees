@@ -14,11 +14,15 @@ export function SectionHeading({ eyebrow, title, text, center = true, light }: {
 
 export function PageHeader({ eyebrow, title, text }: { eyebrow: string; title: string; text?: string }) {
   return (
-    <header className="border-b border-gold/30 bg-linear-to-b from-blush/70 to-transparent py-12 text-center sm:py-16">
-      <div className="wrap">
-        <p className="eyebrow">{eyebrow}</p>
-        <h1 className="mt-3 text-4xl text-burgundy sm:text-5xl">{title}</h1>
-        {text && <p className="mx-auto mt-4 max-w-xl text-charcoal/75">{text}</p>}
+    <header className="hero-bg relative isolate overflow-hidden border-b border-gold/30 pb-14 pt-28 text-center text-ivory sm:pb-16 sm:pt-32">
+      <div
+        aria-hidden
+        className="hero-pattern pointer-events-none absolute inset-0 opacity-[0.12] [mask-image:radial-gradient(ellipse_80%_80%_at_50%_50%,black,transparent)]"
+      />
+      <div className="wrap relative z-10">
+        <p className="eyebrow !text-gold">{eyebrow}</p>
+        <h1 className="mt-3 text-4xl text-ivory sm:text-5xl">{title}</h1>
+        {text && <p className="mx-auto mt-4 max-w-xl text-ivory/80">{text}</p>}
       </div>
     </header>
   );

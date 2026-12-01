@@ -24,7 +24,7 @@ export function WholesalePage() {
       <section className="relative isolate flex min-h-[28rem] items-center bg-burgundy text-ivory">
         <div className="absolute inset-0 -z-10"><Photo src={photos.kanchiStack.src} sizes="100vw" priority /></div>
         <div className="absolute inset-0 -z-10 bg-burgundy/70" />
-        <div className="wrap py-16 text-center">
+        <div className="wrap pb-16 pt-28 text-center sm:pt-32">
           <p className="eyebrow !text-gold">For retailers and resellers</p>
           <h1 className="mx-auto mt-4 max-w-3xl text-4xl sm:text-6xl">Wholesale Sarees, Thoughtfully Chosen</h1>
           <a href="#enquiry" className="btn btn-gold mt-8">Send an enquiry</a>
