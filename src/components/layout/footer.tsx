@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { Mail, MapPin, Phone } from "lucide-react";
+import { Clock, Mail, MapPin, Phone } from "lucide-react";
 import { Logo } from "./logo";
 import { SocialLinks } from "@/components/ui/social";
 import { useStore } from "@/hooks/use-store";
@@ -20,7 +20,7 @@ export function Footer() {
         <div className="space-y-4">
           <Logo settings={s} light />
           <p className="text-sm leading-relaxed">Indian sarees for wholesale and retail customers. Enquire and order on WhatsApp.</p>
-          <SocialLinks settings={s} />
+          <SocialLinks settings={s} light />
         </div>
         <div>
           <h2 className={heading}>Sarees</h2>
@@ -39,10 +39,22 @@ export function Footer() {
         <address className="not-italic">
           <h2 className={heading}>Contact</h2>
           <ul className="space-y-3 text-sm">
-            <li className="flex gap-2"><MapPin className="size-4 shrink-0 text-gold" aria-hidden />{s.address}</li>
-            <li className="flex gap-2"><Phone className="size-4 shrink-0 text-gold" aria-hidden /><a href={`tel:${s.phone.replace(/\s/g, "")}`}>{s.phone}</a></li>
-            <li className="flex gap-2 break-all"><Mail className="size-4 shrink-0 text-gold" aria-hidden /><a href={`mailto:${s.email}`}>{s.email}</a></li>
-            <li className="pl-6">{s.hours}</li>
+            <li className="flex items-start gap-3">
+              <span className="mt-0.5 flex size-7 shrink-0 items-center justify-center rounded-full border border-gold/35 bg-ivory/5 text-gold"><MapPin className="size-3.5" aria-hidden /></span>
+              <span>{s.address}</span>
+            </li>
+            <li className="flex items-center gap-3">
+              <span className="flex size-7 shrink-0 items-center justify-center rounded-full border border-gold/35 bg-ivory/5 text-gold"><Phone className="size-3.5" aria-hidden /></span>
+              <a href={`tel:${s.phone.replace(/\s/g, "")}`} className="hover:text-gold">{s.phone}</a>
+            </li>
+            <li className="flex items-center gap-3 break-all">
+              <span className="flex size-7 shrink-0 items-center justify-center rounded-full border border-gold/35 bg-ivory/5 text-gold"><Mail className="size-3.5" aria-hidden /></span>
+              <a href={`mailto:${s.email}`} className="hover:text-gold">{s.email}</a>
+            </li>
+            <li className="flex items-center gap-3">
+              <span className="flex size-7 shrink-0 items-center justify-center rounded-full border border-gold/35 bg-ivory/5 text-gold"><Clock className="size-3.5" aria-hidden /></span>
+              <span>{s.hours}</span>
+            </li>
           </ul>
         </address>
       </div>
