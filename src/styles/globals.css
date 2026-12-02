@@ -51,16 +51,14 @@
       linear-gradient(135deg, var(--color-burgundy) 0%, var(--color-maroon) 100%);
     background-size: 64px 64px, 100% 100%;
   }
-  /* One continuous warm gradient + delicate woven jaal texture behind every storefront page */
+  /* One continuous warm gradient behind every storefront page */
   .site-bg {
     background-color: var(--color-ivory);
     background-image:
-      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84' fill='none'%3E%3Cpath d='M42 2L82 42L42 82L2 42Z' stroke='%2380622a' stroke-width='0.75' stroke-opacity='0.12'/%3E%3Cpath d='M42 20C46 29 55 38 64 42C55 46 46 55 42 64C38 55 29 46 20 42C29 38 38 29 42 20Z' stroke='%2380622a' stroke-width='0.7' stroke-opacity='0.09'/%3E%3Ccircle cx='42' cy='42' r='1.8' fill='%23c6a15b' fill-opacity='0.24'/%3E%3Ccircle cx='42' cy='2' r='1.4' fill='%23c6a15b' fill-opacity='0.18'/%3E%3Ccircle cx='82' cy='42' r='1.4' fill='%23c6a15b' fill-opacity='0.18'/%3E%3C/svg%3E"),
       radial-gradient(60rem 40rem at 105% 8%, rgb(198 161 91 / .16), transparent 62%),
       radial-gradient(55rem 38rem at -10% 42%, rgb(100 28 43 / .07), transparent 62%),
       radial-gradient(60rem 40rem at 105% 78%, rgb(198 161 91 / .14), transparent 62%),
       linear-gradient(180deg, var(--color-ivory) 0%, var(--color-blush) 34%, var(--color-ivory) 58%, var(--color-champagne) 100%);
-    background-size: 84px 84px, auto, auto, auto, auto;
   }
   .hero-bg {
     background-color: var(--color-burgundy);
