@@ -11,8 +11,12 @@ export function Footer() {
   const categories = useStore(categoryStore);
   const heading = "mb-4 text-xl text-gold";
   return (
-    <footer className="border-t-4 border-gold bg-burgundy text-ivory/85">
-      <div className="wrap grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
+    <footer className="hero-bg relative isolate overflow-hidden border-t-4 border-gold text-ivory/85">
+      <div
+        aria-hidden
+        className="hero-pattern pointer-events-none absolute inset-0 opacity-[0.18] [mask-image:radial-gradient(ellipse_95%_90%_at_50%_50%,black_25%,rgba(0,0,0,0.45)_75%,transparent_100%)]"
+      />
+      <div className="wrap relative z-10 grid gap-10 py-14 sm:grid-cols-2 lg:grid-cols-4">
         <div className="space-y-4">
           <Logo settings={s} light />
           <p className="text-sm leading-relaxed">Indian sarees for wholesale and retail customers. Enquire and order on WhatsApp.</p>
@@ -42,7 +46,7 @@ export function Footer() {
           </ul>
         </address>
       </div>
-      <p className="border-t border-ivory/15 px-4 py-5 text-center text-xs">© {new Date().getFullYear()} {s.businessName}. All rights reserved.</p>
+      <p className="relative z-10 border-t border-ivory/15 px-4 py-5 text-center text-xs">© {new Date().getFullYear()} {s.businessName}. All rights reserved.</p>
     </footer>
   );
 }
