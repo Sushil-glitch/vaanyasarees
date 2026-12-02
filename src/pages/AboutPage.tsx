@@ -107,7 +107,7 @@ export function AboutPage() {
       <section className="hero-bg relative isolate overflow-hidden py-16 text-ivory sm:py-24">
         <div
           aria-hidden
-          className="hero-pattern pointer-events-none absolute inset-0 opacity-[0.12] [mask-image:radial-gradient(ellipse_90%_85%_at_50%_50%,black,transparent)]"
+          className="hero-pattern pointer-events-none absolute inset-0 opacity-[0.22] [mask-image:radial-gradient(ellipse_90%_85%_at_50%_50%,black_25%,transparent)]"
         />
         <div className="wrap relative z-10">
           <SectionHeading light eyebrow="Our journey" title="Woven over time" />

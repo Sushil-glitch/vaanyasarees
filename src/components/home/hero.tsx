@@ -31,7 +31,7 @@ export function Hero() {
       {/* Subtle saree brocade texture, visible on the left and softly faded toward the portrait */}
       <div
         aria-hidden
-        className="hero-pattern pointer-events-none absolute inset-y-0 left-0 w-full opacity-[0.18] [mask-image:radial-gradient(ellipse_90%_85%_at_18%_50%,black_25%,rgba(0,0,0,0.45)_65%,transparent_100%)] lg:w-3/5"
+        className="hero-pattern pointer-events-none absolute inset-y-0 left-0 w-full opacity-[0.26] [mask-image:radial-gradient(ellipse_90%_85%_at_18%_50%,black_30%,rgba(0,0,0,0.55)_70%,transparent_100%)] lg:w-3/5"
       />
 
       {/* Right-aligned portrait with light, narrow edge blend so the saree & shoulder stay bright */}

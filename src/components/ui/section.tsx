@@ -17,7 +17,7 @@ export function PageHeader({ eyebrow, title, text }: { eyebrow: string; title: s
     <header className="hero-bg relative isolate overflow-hidden border-b border-gold/30 pb-14 pt-28 text-center text-ivory sm:pb-16 sm:pt-32">
       <div
         aria-hidden
-        className="hero-pattern pointer-events-none absolute inset-0 opacity-[0.12] [mask-image:radial-gradient(ellipse_80%_80%_at_50%_50%,black,transparent)]"
+        className="hero-pattern pointer-events-none absolute inset-0 opacity-[0.22] [mask-image:radial-gradient(ellipse_85%_85%_at_50%_50%,black_25%,transparent)]"
       />
       <div className="wrap relative z-10">
         <p className="eyebrow !text-gold">{eyebrow}</p>

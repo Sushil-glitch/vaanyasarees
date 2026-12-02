@@ -44,15 +44,23 @@
   .label { display: block; margin-bottom: .4rem; font-size: .74rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: rgb(41 35 33 / .8); }
   .card { background: #fff; border: 1px solid var(--color-beige); border-radius: .875rem; }
   .icon-btn { display: inline-flex; width: 2.75rem; height: 2.75rem; flex: none; align-items: center; justify-content: center; position: relative; }
-  .weave { background-color: var(--color-maroon); background-image: repeating-linear-gradient(45deg, rgb(198 161 91 / .22) 0 1px, transparent 1px 11px), repeating-linear-gradient(-45deg, rgb(198 161 91 / .22) 0 1px, transparent 1px 11px); }
-  /* One continuous warm gradient behind every storefront page */
+  .weave {
+    background-color: var(--color-maroon);
+    background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64' fill='none'%3E%3Cpath d='M32 2L62 32L32 62L2 32Z' stroke='%23c6a15b' stroke-width='0.8' stroke-opacity='0.34'/%3E%3Cpath d='M32 16C36 23 41 28 48 32C41 36 36 41 32 48C28 41 23 36 16 32C23 28 28 23 32 16Z' stroke='%23c6a15b' stroke-width='0.75' stroke-opacity='0.26'/%3E%3Ccircle cx='32' cy='32' r='1.8' fill='%23c6a15b' fill-opacity='0.4'/%3E%3Ccircle cx='32' cy='2' r='1.3' fill='%23c6a15b' fill-opacity='0.32'/%3E%3Ccircle cx='62' cy='32' r='1.3' fill='%23c6a15b' fill-opacity='0.32'/%3E%3C/svg%3E"),
+      linear-gradient(135deg, var(--color-burgundy) 0%, var(--color-maroon) 100%);
+    background-size: 64px 64px, 100% 100%;
+  }
+  /* One continuous warm gradient + delicate woven jaal texture behind every storefront page */
   .site-bg {
     background-color: var(--color-ivory);
     background-image:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84' viewBox='0 0 84 84' fill='none'%3E%3Cpath d='M42 2L82 42L42 82L2 42Z' stroke='%2380622a' stroke-width='0.75' stroke-opacity='0.12'/%3E%3Cpath d='M42 20C46 29 55 38 64 42C55 46 46 55 42 64C38 55 29 46 20 42C29 38 38 29 42 20Z' stroke='%2380622a' stroke-width='0.7' stroke-opacity='0.09'/%3E%3Ccircle cx='42' cy='42' r='1.8' fill='%23c6a15b' fill-opacity='0.24'/%3E%3Ccircle cx='42' cy='2' r='1.4' fill='%23c6a15b' fill-opacity='0.18'/%3E%3Ccircle cx='82' cy='42' r='1.4' fill='%23c6a15b' fill-opacity='0.18'/%3E%3C/svg%3E"),
       radial-gradient(60rem 40rem at 105% 8%, rgb(198 161 91 / .16), transparent 62%),
       radial-gradient(55rem 38rem at -10% 42%, rgb(100 28 43 / .07), transparent 62%),
       radial-gradient(60rem 40rem at 105% 78%, rgb(198 161 91 / .14), transparent 62%),
       linear-gradient(180deg, var(--color-ivory) 0%, var(--color-blush) 34%, var(--color-ivory) 58%, var(--color-champagne) 100%);
+    background-size: 84px 84px, auto, auto, auto, auto;
   }
   .hero-bg {
     background-color: var(--color-burgundy);
@@ -62,7 +70,7 @@
   }
   /* Banarasi/Kanchipuram-inspired zari jaal & butti brocade pattern */
   .hero-pattern {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72' fill='none'%3E%3Cpath d='M36 2L70 36L36 70L2 36Z' stroke='%23c6a15b' stroke-width='0.7' stroke-opacity='0.55'/%3E%3Cpath d='M36 16C40 24 48 32 56 36C48 40 40 48 36 56C32 48 24 40 16 36C24 32 32 24 36 16Z' stroke='%23c6a15b' stroke-width='0.7' stroke-opacity='0.45'/%3E%3Ccircle cx='36' cy='36' r='2.2' fill='%23c6a15b' fill-opacity='0.65'/%3E%3Ccircle cx='36' cy='2' r='1.5' fill='%23c6a15b' fill-opacity='0.5'/%3E%3Ccircle cx='70' cy='36' r='1.5' fill='%23c6a15b' fill-opacity='0.5'/%3E%3Ccircle cx='36' cy='70' r='1.5' fill='%23c6a15b' fill-opacity='0.5'/%3E%3Ccircle cx='2' cy='36' r='1.5' fill='%23c6a15b' fill-opacity='0.5'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72' viewBox='0 0 72 72' fill='none'%3E%3Cpath d='M36 2L70 36L36 70L2 36Z' stroke='%23c6a15b' stroke-width='0.85' stroke-opacity='0.78'/%3E%3Cpath d='M36 16C40 24 48 32 56 36C48 40 40 48 36 56C32 48 24 40 16 36C24 32 32 24 36 16Z' stroke='%23c6a15b' stroke-width='0.8' stroke-opacity='0.65'/%3E%3Ccircle cx='36' cy='36' r='2.3' fill='%23c6a15b' fill-opacity='0.82'/%3E%3Ccircle cx='36' cy='2' r='1.6' fill='%23c6a15b' fill-opacity='0.65'/%3E%3Ccircle cx='70' cy='36' r='1.6' fill='%23c6a15b' fill-opacity='0.65'/%3E%3Ccircle cx='36' cy='70' r='1.6' fill='%23c6a15b' fill-opacity='0.65'/%3E%3Ccircle cx='2' cy='36' r='1.6' fill='%23c6a15b' fill-opacity='0.65'/%3E%3C/svg%3E");
     background-size: 72px 72px;
   }
   /* Traditional temple (korvai) zari border motif */
