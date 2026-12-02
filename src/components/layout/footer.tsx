@@ -27,7 +27,7 @@ export function Footer() {
         <div>
           <h2 className={heading}>Explore</h2>
           <ul className="space-y-2 text-sm">
-            {[["/collections", "Collections"], ["/wholesale", "Wholesale"], ["/about", "About us"], ["/contact", "Contact"], ["/wishlist", "Wishlist"], ["/enquiry", "Enquiry bag"], ["/admin", "Admin (prototype)"]].map(([href, label]) => (
+            {[["/collections", "Collections"], ["/wholesale", "Wholesale"], ["/about", "About us"], ["/contact", "Contact"], ["/wishlist", "Wishlist"], ["/enquiry", "Enquiry bag"]].map(([href, label]) => (
               <li key={href}><Link className="hover:text-gold" to={href}>{label}</Link></li>
             ))}
           </ul>
@@ -42,7 +42,7 @@ export function Footer() {
           </ul>
         </address>
       </div>
-      <p className="border-t border-ivory/15 px-4 py-5 text-center text-xs">© {new Date().getFullYear()} {s.businessName}. Frontend preview — no online payments are taken.</p>
+      <p className="border-t border-ivory/15 px-4 py-5 text-center text-xs">© {new Date().getFullYear()} {s.businessName}. All rights reserved.</p>
     </footer>
   );
 }
